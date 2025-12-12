@@ -16,7 +16,7 @@
     "npm": "~1.0.106"
   },
   "dependencies": {
-    "commander": "~0.5.0",
+    "commander": "~0.6.1",
     "minimatch": "~0.0.5"
   },
   "devDependencies": {}
